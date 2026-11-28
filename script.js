@@ -49,26 +49,21 @@ const githubLink = document.getElementById("githubLink");
 
 // Open Popup When Project Is Clicked
 document.querySelectorAll(".project-card").forEach((card) => {
-
     card.addEventListener("click", () => {
-
         const projectIndex = Number(card.dataset.project);
         const project = projects[projectIndex];
 
-        if (!project) return;
+        if (!project || !modal) return;
 
         modalImage.src = project.image;
         modalImage.alt = project.title;
         modalTitle.textContent = project.title;
         modalDescription.textContent = project.description;
-
         liveDemo.href = project.liveDemo;
         githubLink.href = project.github;
 
         modal.style.display = "flex";
-
     });
-
 });
 
 // Close Popup
@@ -78,18 +73,14 @@ closeModal.addEventListener("click", () => {
 
 // Close Popup When Clicking Outside
 modal.addEventListener("click", (event) => {
-
     if (event.target === modal) {
         modal.style.display = "none";
     }
-
 });
 
 // Close Popup With Escape Key
 document.addEventListener("keydown", (event) => {
-
     if (event.key === "Escape") {
         modal.style.display = "none";
     }
-
 });
