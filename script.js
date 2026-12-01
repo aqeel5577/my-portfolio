@@ -33,7 +33,7 @@ const projects = [
         title: "SaaS Product Landing Page & Customer Onboarding Portal",
         image: "project5.jpg",
         description: "A modern SaaS product landing page with a customer-focused interface and onboarding experience.",
-        liveDemo: "https://aqeel5577.github.io/internship-project/",
+        // liveDemo: "https://aqeel5577.github.io/internship-project/",
         github: "https://github.com/aqeel5577/internship-project"
     }
 ];
